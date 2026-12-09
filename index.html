@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cerrajero Urgente 24hs Congreso FZ</title>
+<meta name="description" content="Cerrajería automotor y domiciliaria las 24 horas. Hipólito Yrigoyen 1954, CABA. Tel. 011 3517-9697.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--alt:#eef1f4;--text:#14171c;--muted:#4d5561;--line:#cfd5dd;--blue:#0b3d91;--orange:#ff6a13}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0e1116;--alt:#181d25;--text:#f3f5f8;--muted:#b6bec9;--line:#323a46}}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{font-family:Archivo,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;padding-bottom:82px}
+h1,h2,h3{line-height:1.15}
+.wrap{width:min(1000px,100% - 32px);margin-inline:auto}
+header{padding:14px 0;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+header strong{display:block;font-weight:900}
+header address{font-style:normal;font-size:.9rem;color:var(--muted)}
+.badge{background:#0d7437;color:#fff;font-weight:700;font-size:.8rem;border-radius:99px;padding:6px 14px}
+.hero{background:var(--blue);color:#fff;padding:44px 0;border-bottom:8px solid var(--orange)}
+h1{font-size:clamp(2.1rem,7vw,3.8rem);font-weight:900;max-width:17ch}
+.hero p{font-size:1.1rem;margin:14px 0 22px;max-width:48ch}
+.numero{display:block;font-weight:900;font-size:clamp(2.4rem,11vw,5.5rem);color:#fff;text-decoration:none;font-variant-numeric:tabular-nums;margin-bottom:18px;white-space:nowrap}
+.acciones{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;text-align:center;text-decoration:none;font:700 1rem Archivo,Arial,sans-serif;padding:15px 22px;border-radius:8px;border:2px solid currentColor;color:inherit;background:transparent;cursor:pointer}
+.llamar{background:var(--orange);border-color:var(--orange);color:#14171c}
+.wa{background:#25d366;border-color:#25d366;color:#06240f}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #46a6ff;outline-offset:2px}
+section{padding:48px 0}
+.alt{background:var(--alt)}
+h2{font-size:1.9rem;font-weight:900;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.servicio{border-left:6px solid var(--orange);padding-left:16px}
+.servicio p{color:var(--muted);margin-top:6px}
+.nota{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-bottom:24px}
+.nota strong{font-size:3.5rem;font-weight:900;line-height:1}
+.estrellas{color:#d98c00;font-size:1.2rem;letter-spacing:2px}
+blockquote{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:20px}
+blockquote footer{font-weight:700;font-size:.9rem;margin-top:12px}
+.telefono{font-size:1.8rem;font-weight:900;margin:6px 0 16px}
+.pedido-box{max-width:520px;margin-inline:auto;color:#14171c;border-top:6px solid var(--orange)}
+.pedido-box h3{margin-bottom:6px}
+.pedido-box input,.pedido-box select{font:inherit;background:#fff;color:#14171c}
+.pie{background:#0a1a38;color:#e3e9f3;padding:32px 0}
+.pie a{color:#ffa05f;font-weight:700}
+.pie p{margin-bottom:8px}
+.barra{position:fixed;inset:auto 0 0;padding:10px 12px;background:#0a1a38;z-index:10;display:flex;gap:10px}
+.barra .btn{flex:1;padding:13px}
+@media (min-width:761px){.barra{display:none}body{padding-bottom:0}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div>
+      <strong>Cerrajero Urgente 24hs Congreso FZ</strong>
+      <address>Hipólito Yrigoyen 1954, CABA</address>
+    </div>
+    <span class="badge">● ABIERTO AHORA · GUARDIA 24 HS</span>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <h1>Cerrajero de urgencia para tu auto o tu casa</h1>
+      <p>Guardia las 24 horas, de lunes a domingo. Llamá y consultá disponibilidad para tu zona.</p>
+      <a class="numero js-llamar" href="tel:01135179697">011 3517-9697</a>
+      <div class="acciones">
+        <a id="btnLlamar" class="btn llamar" href="tel:01135179697">📞 Llamar ahora</a>
+        <a class="btn wa" href="https://wa.me/541135179697?text=Hola!%20Tengo%20una%20urgencia%20de%20cerrajer%C3%ADa." target="_blank" rel="noopener">💬 WhatsApp de urgencias</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="wrap">
+    <h2>Servicios</h2>
+    <div class="grid" id="servicios"></div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>Opiniones de clientes</h2>
+      <div class="nota">
+        <strong>5.0</strong>
+        <span class="estrellas" aria-label="5 de 5 estrellas">★★★★★</span>
+        <span>Más de 120 reseñas en Google Maps</span>
+      </div>
+      <div class="grid" id="resenas"></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="contacto">
+<div class="pedido-box" style="padding: 20px; background: #fff; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);">
+  <h3>¿Tenés una urgencia o necesitás asistencia?</h3>
+  <p style="color: #666; font-size: 0.9rem; margin-bottom: 15px;">Escribinos ahora por WhatsApp o llamanos directo al 011 3517-9697 las 24 hs.</p>
+
+  <div style="margin-bottom: 12px;">
+    <input type="text" id="nombreCliente" placeholder="Tu nombre o calle / zona aproximada" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+  </div>
+  
+  <div style="margin-bottom: 12px;">
+    <select id="productoInteres" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+      <option value="URGENCIA: Cerrajería Domiciliaria (puerta / cerradura)">🚨 URGENCIA: Cerrajería Domiciliaria</option>
+      <option value="URGENCIA: Cerrajería Automotor (auto / llave)">🚗 URGENCIA: Cerrajería Automotor</option>
+      <option value="Cambio de cerradura o presupuesto">Cambio de cerradura o presupuesto</option>
+      <option value="Consulta general">Consulta general</option>
+    </select>
+  </div>
+
+  <button onclick="enviarWhatsApp()" style="width: 100%; background: #25D366; color: white; border: none; padding: 14px; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 1rem;">
+    📲 Pedir Asistencia por WhatsApp
+  </button>
+</div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="wrap">
+    <p><strong>Cerrajero Urgente 24hs Congreso FZ</strong></p>
+    <p>Hipólito Yrigoyen 1954, CABA</p>
+    <p>Atención de guardia las 24 horas · Lunes a Domingo</p>
+    <p><a class="js-maps" href="#" target="_blank" rel="noopener">Google Maps</a> · <a class="js-ig" href="#" target="_blank" rel="noopener">Instagram</a></p>
+  </div>
+</footer>
+
+<div class="barra">
+  <a class="btn llamar js-llamar" href="tel:01135179697">📞 Llamar</a>
+  <a class="btn wa" href="https://wa.me/541135179697" target="_blank" rel="noopener">💬 WhatsApp</a>
+</div>
+
+<script>
+  const CONFIG = {
+    nombreLocal: "Cerrajero Urgente 24hs Congreso FZ",
+    direccion: "Hipólito Yrigoyen 1954, CABA",
+    telefono: "541135179697",
+    telefonoLlamar: "01135179697",
+    telefonoVisible: "011 3517-9697",
+    whatsapp: "541135179697",
+    catalogoWhatsAppUrl: "https://wa.me/541135179697",
+    instagramUrl: "https://www.instagram.com/cerrajeriafz24hs/",
+    horarios: {
+      texto: "Atención de guardia las 24 horas · Lunes a Domingo",
+      apertura: 0.0,
+      cierre: 24.0,
+      es24Horas: true
+    },
+    mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cerrajero+Urgente+24hs+Congreso+FZ+Hipolito+Yrigoyen+1954+Buenos+Aires",
+    productos: [
+      { id: "automotor", nombre: "Cerrajería Automotor", desc: "Apertura de autos, llaves codificadas o trabadas y asistencia de urgencia en la vía pública." },
+      { id: "domiciliaria", nombre: "Cerrajería Domiciliaria", desc: "Apertura de puertas, cambio de cerraduras y soluciones rápidas para hogares y consorcios." },
+      { id: "guardia-24hs", nombre: "Guardia Activa 24 Horas", desc: "Disponibilidad real día y noche para resolver imprevistos sin demoras innecesarias." },
+      { id: "presupuestos", nombre: "Atención y Presupuestos", desc: "Contacto inmediato por WhatsApp o llamada telefónica para consultar disponibilidad y zonas de traslado." }
+    ],
+    resenasReales: [
+      {
+        autor: "Cliente en Google Maps",
+        estrellas: "★★★★★",
+        texto: "Excelente atención y rapidez ante una urgencia. Muy recomendables por la seriedad y el trato."
+      },
+      {
+        autor: "Usuario Verificado",
+        estrellas: "★★★★★",
+        texto: "Me resolvieron el problema al toque y con mucha prolijidad. Un servicio de 24 hs que realmente responde."
+      },
+      {
+        autor: "Cliente Satisfecho",
+        estrellas: "★★★★★",
+        texto: "Muy buena predisposición, claros y eficaces tanto para el auto como para la puerta de casa."
+      }
+    ]
+  };
+
+  const todos = (sel, fn) => document.querySelectorAll(sel).forEach(fn);
+  todos('#btnLlamar, .js-llamar', a => a.href = "tel:" + CONFIG.telefonoLlamar);
+  todos('.js-maps', a => a.href = CONFIG.mapsUrl);
+  todos('.js-ig', a => a.href = CONFIG.instagramUrl);
+
+  document.getElementById('servicios').innerHTML = CONFIG.productos.map(p =>
+    `<article class="servicio" id="${p.id}"><h3>${p.nombre}</h3><p>${p.desc}</p></article>`
+  ).join('');
+
+  document.getElementById('resenas').innerHTML = CONFIG.resenasReales.map(r =>
+    `<blockquote><div class="estrellas">${r.estrellas}</div><p>“${r.texto}”</p><footer>${r.autor}</footer></blockquote>`
+  ).join('');
+
+  function enviarWhatsApp() {
+    const nombre = document.getElementById('nombreCliente').value || 'Cliente';
+    const motivo = document.getElementById('productoInteres').value;
+    const mensaje = `Hola! Soy ${nombre}. Vi la web de Cerrajero Urgente 24hs Congreso FZ y necesito asistencia por: ${motivo}.`;
+    const url = `https://api.whatsapp.com/send?phone=${CONFIG.whatsapp}&text=` + encodeURIComponent(mensaje);
+    window.open(url, '_blank');
+  }
+</script>
+</body>
+</html>
